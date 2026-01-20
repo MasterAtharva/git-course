@@ -1,2 +1,0 @@
-user = atha32
-pass = mjl43
