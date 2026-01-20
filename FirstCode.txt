@@ -7,3 +7,6 @@ submit data to database
 
 create user
 process user data
+
+
+create an avatar for user 
